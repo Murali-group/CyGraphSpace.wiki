@@ -28,6 +28,10 @@ as part of its dependencies to establish its connection with the GraphSpace.
 * You will be most likely to work on CyGraphSpaceApp for development.
     
 ## CyGraphSpaceApp classes overview:
+The flowchart below shows an overview of the app with the classes responsible for each step:
+
+![](https://raw.githubusercontent.com/wiki/Murali-group/CyGraphSpace/img/app-process-flowchart.png)
+
 - CyActivator
     - used to register services used by CyGraphSpaceApp
     - Edit class when you need to add/remove/edit new services to CyGraphSpaceApp
